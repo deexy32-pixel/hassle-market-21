@@ -1,0 +1,92 @@
+{
+  "server": 21,
+  "currency": "RUB",
+  "dataset_type": "user_supplied_screenshot_examples",
+  "notice": "Это примеры объявлений с присланных пользователем скриншотов, а не live-данные. Не использовать как средние рыночные цены.",
+  "items": [
+    {
+      "id": "snap-bmw-m4",
+      "name": "BMW M4 G82",
+      "category": "cars",
+      "deal_type": "sell",
+      "emoji": "🚘",
+      "description": "Сервер 21 · цена договорная",
+      "price_value": null,
+      "price_label": "Цена договорная",
+      "source_label": "Снимок HASSLE Market · пример",
+      "source_type": "user_screenshot",
+      "observed_at": null,
+      "image_url": null
+    },
+    {
+      "id": "snap-skin-285",
+      "name": "Скин ID 285",
+      "category": "clothes",
+      "deal_type": "sell",
+      "emoji": "🧥",
+      "description": "Сервер 21",
+      "price_value": 6000000,
+      "price_label": "6 000 000 ₽",
+      "source_label": "Снимок HASSLE Market · пример",
+      "source_type": "user_screenshot",
+      "observed_at": null,
+      "image_url": null
+    },
+    {
+      "id": "snap-skin-226",
+      "name": "Скин ID 226",
+      "category": "clothes",
+      "deal_type": "sell",
+      "emoji": "👚",
+      "description": "Сервер 21",
+      "price_value": 300000,
+      "price_label": "300 000 ₽",
+      "source_label": "Снимок HASSLE Market · пример",
+      "source_type": "user_screenshot",
+      "observed_at": null,
+      "image_url": null
+    },
+    {
+      "id": "snap-subsidy",
+      "name": "Семейная субсидия",
+      "category": "other",
+      "deal_type": "sell",
+      "emoji": "📕",
+      "description": "Сервер 21",
+      "price_value": 100000,
+      "price_label": "100 000 ₽",
+      "source_label": "Снимок HASSLE Market · пример",
+      "source_type": "user_screenshot",
+      "observed_at": null,
+      "image_url": null
+    },
+    {
+      "id": "snap-skin-7073-buy",
+      "name": "Скин ID 7073",
+      "category": "clothes",
+      "deal_type": "buy",
+      "emoji": "🧥",
+      "description": "Сервер 21 · покупка",
+      "price_value": 2500000,
+      "price_label": "2 500 000 ₽",
+      "source_label": "Снимок HASSLE Market · пример",
+      "source_type": "user_screenshot",
+      "observed_at": null,
+      "image_url": null
+    },
+    {
+      "id": "snap-tundra-buy",
+      "name": "Toyota Tundra Camper",
+      "category": "cars",
+      "deal_type": "buy",
+      "emoji": "🚙",
+      "description": "Сервер 21 · бюджет свободный",
+      "price_value": null,
+      "price_label": "Бюджет свободный",
+      "source_label": "Снимок HASSLE Market · пример",
+      "source_type": "user_screenshot",
+      "observed_at": null,
+      "image_url": null
+    }
+  ]
+}
