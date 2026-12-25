@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="ru"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#0b1020"><title>HASSLE MARKET 21</title>
+<script src="https://telegram.org/js/telegram-web-app.js"></script>
+<style>
+:root{color-scheme:dark;--bg:#0b1020;--panel:#141f33;--line:#293a56;--muted:#91a2bd;--text:#f4f7fc;--blue:#69a7ff}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at 85% -10%,#203b66,transparent 42%),var(--bg);color:var(--text);font:15px/1.45 system-ui,-apple-system,Segoe UI,sans-serif}
+.app{max-width:760px;margin:auto;padding:calc(18px + env(safe-area-inset-top)) 16px 100px}
+header{display:flex;justify-content:space-between;align-items:center;margin-bottom:20px}.brand{font-weight:900;letter-spacing:.07em;font-size:20px}.sub{color:var(--muted);font-size:10px;letter-spacing:.15em;margin-top:3px}.server{border:1px solid #31547d;background:#172b46;color:#a9d0ff;border-radius:99px;padding:7px 11px;font-size:12px}
+.hero{border:1px solid #2b4264;background:linear-gradient(130deg,#1a3152,#15223a);padding:19px;border-radius:20px}.eyebrow{font-size:11px;color:#a9c8f2;letter-spacing:.13em;font-weight:800}.hero h1{font-size:27px;line-height:1.13;margin:8px 0}.hero p{margin:0;color:#b8c8df;font-size:13px}
+.search{display:flex;gap:10px;align-items:center;background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:0 14px;margin:17px 0}.search input{width:100%;padding:15px 0;border:0;outline:0;background:transparent;color:var(--text);font:inherit}.search input::placeholder{color:#71829d}
+.filters{display:flex;gap:8px;overflow:auto;padding:2px 0 10px;scrollbar-width:none}.chip{white-space:nowrap;border:1px solid var(--line);border-radius:99px;padding:8px 13px;background:#111a2b;color:#b8c6da;font:600 12px system-ui;cursor:pointer}.chip.active{background:#234875;border-color:#427fbe;color:white}
+.head{display:flex;justify-content:space-between;align-items:center;margin:15px 0 11px}.head h2{font-size:16px;margin:0}.count{font-size:11px;color:var(--muted)}
+.notice{display:flex;gap:10px;background:#171f30;border:1px solid #33425b;border-radius:13px;padding:12px;margin:12px 0 16px;color:#b9c7da;font-size:12px}.notice b{color:#f4d28c}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:11px}.tile{background:linear-gradient(160deg,#19263c,#121b2c);border:1px solid var(--line);border-radius:16px;padding:14px;min-height:135px}.art{height:58px;display:grid;place-items:center;font-size:35px;background:linear-gradient(135deg,#223c60,#18283f);border-radius:12px;margin-bottom:12px}.tile strong{font-size:14px}.tile small{color:var(--muted);font-size:11px}.empty{border:1px dashed #34445e;border-radius:16px;padding:25px 16px;text-align:center;color:var(--muted);grid-column:1/-1}.empty .emoji{font-size:30px;margin-bottom:8px}
+.sources{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:20px}.source{background:#121c2d;border:1px solid var(--line);border-radius:13px;padding:12px}.source strong{font-size:12px;display:block}.source span{font-size:10px;color:var(--muted)}
+nav{position:fixed;bottom:0;left:0;right:0;padding:10px 12px calc(10px + env(safe-area-inset-bottom));background:#0d1423ed;backdrop-filter:blur(16px);border-top:1px solid #25334b;display:flex;justify-content:center}nav .inner{width:min(760px,100%);display:grid;grid-template-columns:repeat(3,1fr);gap:8px}.navbtn{border:0;border-radius:12px;background:transparent;color:#8294b0;padding:9px 5px;font:600 11px system-ui}.navbtn.active{background:#1c3454;color:#d9eaff}.navbtn span{display:block;font-size:17px;margin-bottom:3px}
+@media(min-width:620px){.grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
+</style></head><body>
+<main class="app">
+<header><div><div class="brand">HASSLE MARKET</div><div class="sub">COMMUNITY MARKET · SERVER 21</div></div><div class="server">● СЕРВЕР 21</div></header>
+<section class="hero"><div class="eyebrow">MARKETPLACE / 21</div><h1>Найди нужное.<br>Сравни цены.</h1><p>Предметы, транспорт, одежда и объявления игроков — в одном месте.</p></section>
+<label class="search"><span>⌕</span><input id="search" type="search" placeholder="Поиск предметов, машин, кейсов…" autocomplete="off"></label>
+<div class="filters" id="filters"></div><div class="head"><h2 id="heading">Каталог</h2><span class="count" id="count">0 позиций</span></div>
+<div class="notice">ℹ️ <div><b>Источники цен подключаются.</b> Мы не показываем выдуманные котировки. Цены появятся после проверки официального маркета и объявлений игроков.</div></div>
+<section class="grid" id="grid" aria-live="polite"></section>
+<section class="sources"><div class="source"><strong>◉ Официальный маркет</strong><span>Ожидает подключения</span></div><div class="source"><strong>◉ Объявления игроков</strong><span>Telegram-источники ожидают подключения</span></div></section>
+</main><nav><div class="inner"><button class="navbtn active" data-tab="catalog"><span>▦</span>Каталог</button><button class="navbtn" data-tab="favorites"><span>♡</span>Избранное</button><button class="navbtn" data-tab="about"><span>ⓘ</span>О проекте</button></div></nav>
+<script>
+(()=>{const tg=window.Telegram?.WebApp;if(tg){tg.ready();tg.expand();try{tg.setHeaderColor('#0b1020');tg.setBackgroundColor('#0b1020')}catch(e){}}
+const cats=[['all','✦ Все'],['items','📦 Предметы'],['cars','🚘 Машины'],['clothes','👕 Одежда'],['accessories','⌚ Аксессуары'],['cases','🧰 Кейсы'],['other','✧ Другое']];
+const products=[];let cat='all',tab='catalog',fav=new Set();const filters=document.querySelector('#filters'),grid=document.querySelector('#grid'),search=document.querySelector('#search');
+function renderFilters(){filters.innerHTML=cats.map(([id,n])=>'<button class="chip '+(cat===id?'active':'')+'" data-cat="'+id+'">'+n+'</button>').join('')}
+function render(){const q=search.value.trim().toLocaleLowerCase('ru');const list=products.filter(p=>(cat==='all'||p.category===cat)&&(!q||p.name.toLocaleLowerCase('ru').includes(q))&&(tab!=='favorites'||fav.has(p.id)));document.querySelector('#heading').textContent=tab==='favorites'?'Избранное':tab==='about'?'О проекте':'Каталог';document.querySelector('#count').textContent=list.length+' позиций';if(tab==='about'){grid.innerHTML='<div class="empty"><div class="emoji">🛠️</div><b>HASSLE MARKET 21</b><p>Telegram Mini App для поиска товаров и сравнения цен на 21 сервере.</p><p>Источники: официальный маркет и объявления игроков.</p></div>';return}grid.innerHTML=list.length?list.map(p=>'<article class="tile"><div class="art">'+(p.emoji||'📦')+'</div><strong>'+p.name+'</strong><br><small>'+p.description+'</small></article>').join(''):'<div class="empty"><div class="emoji">'+(tab==='favorites'?'♡':'⌕')+'</div><b>'+(tab==='favorites'?'Избранное пока пусто':'Каталог готовится к загрузке')+'</b><p>'+(tab==='favorites'?'Добавляй товары, чтобы следить за ними.':'После подключения проверенных источников здесь появятся товары, фотографии и актуальные цены.')+'</p></div>'}
+filters.addEventListener('click',e=>{const b=e.target.closest('[data-cat]');if(!b)return;cat=b.dataset.cat;renderFilters();render()});search.addEventListener('input',render);document.querySelector('nav').addEventListener('click',e=>{const b=e.target.closest('[data-tab]');if(!b)return;tab=b.dataset.tab;document.querySelectorAll('.navbtn').forEach(x=>x.classList.toggle('active',x===b));render()});renderFilters();render()})();
+</script></body></html>
