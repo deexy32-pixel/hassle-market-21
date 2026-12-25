@@ -26,7 +26,7 @@ For Telegram, host the site over HTTPS and configure its URL as the Mini App URL
 Every live price must retain its source and observation time. Asking prices must not be presented as confirmed sale prices.
 ## Catalog data file
 
-The frontend reads `data/products.json` at runtime. The file is intentionally separate from the UI so a future verified source adapter can replace or refresh the dataset without editing the page. Current six records are examples transcribed from user-provided screenshots, not live listings or market averages. Their `source_type` is `user_screenshot`, `observed_at` and `image_url` are null, and they must not be presented as current prices.
+The frontend reads `data/products.json` at runtime. The file is intentionally separate from the UI so a future verified source adapter can replace or refresh the dataset without editing the page. The dataset currently mixes examples transcribed from user screenshots with community case-price estimates for server 21. Community estimates are not confirmed sales or live prices. The Old Team News post explicitly warns that prices change daily. Records preserve `source_type`, `source_url`, `price_min`, `price_max`, `observed_at`, and `image_url` where available; unknown observation dates remain null. Never present these values as current official market averages.
 
 ## Required verified feed fields
 
