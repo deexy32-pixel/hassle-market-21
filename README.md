@@ -24,3 +24,10 @@ For Telegram, host the site over HTTPS and configure its URL as the Mini App URL
 4. Add Telegram bot notifications for watched items and price changes.
 
 Every live price must retain its source and observation time. Asking prices must not be presented as confirmed sale prices.
+## Catalog data file
+
+The frontend reads `data/products.json` at runtime. The file is intentionally separate from the UI so a future verified source adapter can replace or refresh the dataset without editing the page. Current six records are examples transcribed from user-provided screenshots, not live listings or market averages. Their `source_type` is `user_screenshot`, `observed_at` and `image_url` are null, and they must not be presented as current prices.
+
+## Required verified feed fields
+
+For each imported listing, preserve `server`, `listing_id`, `name`, `category`, `deal_type` (`buy` or `sell`), numeric price where available, currency, original image URL where permitted, source URL, seller label if public, and observed timestamp. Keep game-derived average prices separate from marketplace asking prices. Do not scrape authenticated/private endpoints or bypass access controls; use an official API, export, or written permission from the marketplace operator.
